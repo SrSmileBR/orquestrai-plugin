@@ -1,0 +1,14 @@
+{
+  "name": "orquestrai",
+  "description": "Plugins do OrquestrAI para o Claude Code.",
+  "owner": {
+    "name": "OrquestrAI"
+  },
+  "plugins": [
+    {
+      "name": "orquestrai",
+      "source": "./plugin/orquestrai",
+      "description": "Skills que ligam o Claude aos processos, clientes e aprovações do OrquestrAI — inclusive para trabalho fora do sistema (páginas, Meta Ads)."
+    }
+  ]
+}

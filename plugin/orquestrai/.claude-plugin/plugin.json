@@ -1,0 +1,6 @@
+{
+  "name": "orquestrai",
+  "version": "0.2.0",
+  "description": "O Claude trabalhando pela agência guiado pelos processos do OrquestrAI: rotina do dia, execução de passos, kickoff, páginas e tráfego — com autonomia, aprovações e entregas registradas.",
+  "author": { "name": "OrquestrAI" }
+}
